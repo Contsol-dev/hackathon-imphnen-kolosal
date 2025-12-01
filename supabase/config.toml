@@ -1,0 +1,10 @@
+# Contents of /next-supabase-fullstack/supabase/config.toml
+
+[functions]
+  handler = "index.handler"
+  max_duration = 60
+  memory_size = 128
+
+[env]
+  SUPABASE_URL = "your_supabase_url"
+  SUPABASE_ANON_KEY = "your_supabase_anon_key"

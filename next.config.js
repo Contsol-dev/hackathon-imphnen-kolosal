@@ -1,0 +1,11 @@
+module.exports = {
+  reactStrictMode: true,
+  env: {
+    SUPABASE_URL: process.env.SUPABASE_URL,
+    SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY,
+  },
+  webpack: (config) => {
+    // Custom webpack configurations can be added here
+    return config;
+  },
+};
